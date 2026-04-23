@@ -1,0 +1,9 @@
+.git
+.idea
+.worktrees
+.DS_Store
+node_modules
+dist
+*.tsbuildinfo
+.env
+.env.local
